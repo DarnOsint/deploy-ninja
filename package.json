@@ -1,0 +1,31 @@
+{
+  "name": "deploy-ninja",
+  "version": "1.0.0",
+  "description": "Unified deployment CLI for Vercel, Railway, and Netlify — auto-detects your framework and deploys to the right platform.",
+  "main": "src/index.js",
+  "bin": {
+    "deploy-ninja": "./src/index.js",
+    "dninja": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "deploy",
+    "vercel",
+    "railway",
+    "netlify",
+    "cli",
+    "devops",
+    "deployment"
+  ],
+  "author": "DarnOsint",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "execa": "^5.1.1",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1"
+  }
+}
